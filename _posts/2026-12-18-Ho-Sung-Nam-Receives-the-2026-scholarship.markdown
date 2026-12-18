@@ -6,7 +6,7 @@ excerpt: "남호성 학생, 2026 생명과학대학지원재단 특별장학금 
 comments: true
 ---
 
-![ex_screenshot](/assets/img/NHSaward.png)
+![ex_screenshot](/assets/img/NHSaward.jpg)
 ![ex_screenshot](/assets/img/NHSaward2.jpg)
 
 석박사통합과정 남호성 학생이 고려대학교 생명과학대학지원재단에서 특별장학금을 수상하였습니다.<br/>
