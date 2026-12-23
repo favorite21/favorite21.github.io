@@ -27,10 +27,8 @@ comments: false
 | ![ex_screenshot](/assets/img/LTJ.jpg) | __Lim, Tae Jun__ | MS student | steven329(a)korea.ac.kr |
 | ![ex_screenshot](/assets/img/LKK.jpg) | __Lee, Gyung Gyu__ | MS student | lkk6056(a)korea.ac.kr |
 | ![ex_screenshot](/assets/img/NHS.jpg) | __Nam, Ho Sung__ | MS/Ph. D. student | myrechall(a)korea.ac.kr |
-| ![ex_screenshot](/assets/img/20260818_JSM.png) | __Jung, Sangmin__ | Undergraduate Student | jsm030701(a)korea.ac.kr |
-| ![ex_screenshot](/assets/img/LSH.png) | __Lee, Seongho__ | Undergraduate Student | skystar1230(a)korea.ac.kr |
-| ![ex_screenshot](/assets/img/KYS.png) | __Kim, Yunsang__ | Undergraduate Student | yskiww(a)korea.ac.kr |
-| ![ex_screenshot](/assets/img/AEH.png) | __Ahn, Eonha__ | Undergraduate Student | 21491h(a)korea.ac.kr |
+| ![ex_screenshot](/assets/img/LSH.png) | __Lee, Seongho__ | MS/Ph. D. student | skystar1230(a)korea.ac.kr |
+| ![ex_screenshot](/assets/img/AEH.png) | __Ahn, Eonha__ | MS/Ph. D. student | 21491h(a)korea.ac.kr |
 | ![ex_screenshot](/assets/img/KHK2.jpg) | __Kim, Hea Kyoung__ | Office manager | entoko8(a)naver.com |
 |----
 | |
